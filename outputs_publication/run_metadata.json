@@ -1,0 +1,8 @@
+{
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "matplotlib": "3.10.8",
+  "platform": "Linux-4.4.0-x86_64-with-glibc2.41",
+  "machine": "x86_64",
+  "total_runtime_s": 2.91047874700007
+}

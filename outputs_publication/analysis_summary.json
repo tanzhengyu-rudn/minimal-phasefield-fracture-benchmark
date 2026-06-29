@@ -1,0 +1,246 @@
+{
+  "baseline_cfg": {
+    "L": 1.0,
+    "E": 1.0,
+    "Gc0": 0.003,
+    "l0": 0.15,
+    "k": 1e-06,
+    "N": 201,
+    "U_max": 0.12,
+    "tol": 5e-05,
+    "max_iter": 60,
+    "beta": 0.35,
+    "defect_width": 0.06,
+    "xc": 0.5
+  },
+  "baseline": {
+    "peak_load": 0.044521658432792884,
+    "peak_disp": 0.07756717518813397,
+    "avg_iterations": 7.123595505617978,
+    "max_iterations": 55,
+    "final_energy_error_rel": 0.001929220756072176,
+    "max_energy_error_rel": 0.013515977873827498,
+    "peak_formula": 0.04592793267718459,
+    "peak_error_beta0": 1.7777777423687517e-06,
+    "peak_error_defect": 0.030619149663801342,
+    "rmse_beta0": 8.721687325918345e-13,
+    "rmse_defect": 0.012884607573527948,
+    "peak_step": 45,
+    "max_defect_step": 69,
+    "max_defect_U": 0.09824758900557373
+  },
+  "stationary_rows": [
+    {
+      "N": 81,
+      "h": 0.00625,
+      "L2_error": 5.62874399667422e-05,
+      "Linf_error": 2.7798611575480248e-05,
+      "width_num": 0.20916509816409118,
+      "width_exact": 0.20909762230396223
+    },
+    {
+      "N": 161,
+      "h": 0.003125,
+      "L2_error": 1.4076229999310022e-05,
+      "Linf_error": 6.951032523738743e-06,
+      "width_num": 0.20911786643310576,
+      "width_exact": 0.20909762230396223
+    },
+    {
+      "N": 321,
+      "h": 0.0015625,
+      "L2_error": 3.519330716671804e-06,
+      "Linf_error": 1.7378118088995365e-06,
+      "width_num": 0.2090999264443571,
+      "width_exact": 0.20909762230396223
+    },
+    {
+      "N": 641,
+      "h": 0.00078125,
+      "L2_error": 8.798497844961902e-07,
+      "Linf_error": 4.3446029673877007e-07,
+      "width_num": 0.2090984668596402,
+      "width_exact": 0.20909762230396223
+    }
+  ],
+  "mesh_rows": [
+    {
+      "N": 81,
+      "h": 0.0125,
+      "peak_load": 0.04452125644350299,
+      "peak_disp": 0.07756717518813397,
+      "eff_width": 0.2267368496785419,
+      "avg_iterations": 7.202247191011236,
+      "runtime_s": 0.13496802899999238
+    },
+    {
+      "N": 161,
+      "h": 0.00625,
+      "peak_load": 0.044521614394296694,
+      "peak_disp": 0.07756717518813397,
+      "eff_width": 0.2271790422621815,
+      "avg_iterations": 7.157303370786517,
+      "runtime_s": 0.22211755600005745
+    },
+    {
+      "N": 201,
+      "h": 0.005,
+      "peak_load": 0.044521658432792884,
+      "peak_disp": 0.07756717518813397,
+      "eff_width": 0.22728633079525112,
+      "avg_iterations": 7.123595505617978,
+      "runtime_s": 0.25588734000007207
+    },
+    {
+      "N": 321,
+      "h": 0.003125,
+      "peak_load": 0.04452170471673285,
+      "peak_disp": 0.07756717518813397,
+      "eff_width": 0.22729132120343032,
+      "avg_iterations": 7.078651685393258,
+      "runtime_s": 0.36951499400015564
+    },
+    {
+      "N": 641,
+      "h": 0.0015625,
+      "peak_load": 0.04452172664073044,
+      "peak_disp": 0.07756717518813397,
+      "eff_width": 0.22733686381420382,
+      "avg_iterations": 7.314606741573034,
+      "runtime_s": 0.787871191000022
+    }
+  ],
+  "k_rows": [
+    {
+      "k": 0.0001,
+      "peak_load": 0.04451122241081455,
+      "peak_disp": 0.07691397792339179,
+      "post_peak_slope": -0.04877207153522215,
+      "runtime_s": 0.11528917200007527
+    },
+    {
+      "k": 1e-06,
+      "peak_load": 0.04450343717964755,
+      "peak_disp": 0.07691397792339179,
+      "post_peak_slope": -0.04891983674393017,
+      "runtime_s": 0.09761533599998984
+    },
+    {
+      "k": 1e-08,
+      "peak_load": 0.04450335932640094,
+      "peak_disp": 0.07691397792339179,
+      "post_peak_slope": -0.048921314881167265,
+      "runtime_s": 0.0994232400000783
+    }
+  ],
+  "beta_rows": [
+    {
+      "beta": 0.0,
+      "peak_load": 0.04592677972270873,
+      "peak_disp": 0.08213955604132923,
+      "eff_width": 0.27008881922675027,
+      "runtime_s": 0.030287724999880083
+    },
+    {
+      "beta": 0.15,
+      "peak_load": 0.045468276575319266,
+      "peak_disp": 0.08083316151184487,
+      "eff_width": 0.22885276320085723,
+      "runtime_s": 0.1009029310000642
+    },
+    {
+      "beta": 0.35,
+      "peak_load": 0.04450343717964755,
+      "peak_disp": 0.07691397792339179,
+      "eff_width": 0.22664553264027487,
+      "runtime_s": 0.09783929900004296
+    },
+    {
+      "beta": 0.55,
+      "peak_load": 0.04273309915135444,
+      "peak_disp": 0.07168839980545434,
+      "eff_width": 0.22267168952612432,
+      "runtime_s": 0.09650345800014293
+    }
+  ],
+  "l0_rows": [
+    {
+      "l0": 0.05,
+      "N": 101,
+      "h": 0.01,
+      "peak_load": 0.06880745394513652,
+      "peak_disp": 0.09,
+      "eff_width": 0.15960885568965433,
+      "ref_width_2l0ln2": 0.06931471805599453,
+      "runtime_s": 0.06300152099993284
+    },
+    {
+      "l0": 0.1,
+      "N": 101,
+      "h": 0.01,
+      "peak_load": 0.05384688704043967,
+      "peak_disp": 0.08919642857142858,
+      "eff_width": 0.17751855276662443,
+      "ref_width_2l0ln2": 0.13862943611198905,
+      "runtime_s": 0.1185695910000959
+    },
+    {
+      "l0": 0.2,
+      "N": 101,
+      "h": 0.01,
+      "peak_load": 0.038686765009530576,
+      "peak_disp": 0.06774082963767125,
+      "eff_width": 0.25749097938296706,
+      "ref_width_2l0ln2": 0.2772588722239781,
+      "runtime_s": 0.0933656610000071
+    },
+    {
+      "l0": 0.5,
+      "N": 101,
+      "h": 0.01,
+      "peak_load": 0.02453777173990054,
+      "peak_disp": 0.043558604201695904,
+      "eff_width": 0.3040088827694367,
+      "ref_width_2l0ln2": 0.6931471805599453,
+      "runtime_s": 0.05874939000000268
+    }
+  ],
+  "runtime_rows": [
+    {
+      "task": "Quick-run settings",
+      "config": "N=81, schedule=quick",
+      "runtime_s": 0.07263333000014427
+    },
+    {
+      "task": "Baseline publication run",
+      "config": "N=201, schedule=default",
+      "runtime_s": 0.25588734000007207
+    },
+    {
+      "task": "Mesh convergence suite",
+      "config": "N=81:641",
+      "runtime_s": 1.7703591100002996
+    },
+    {
+      "task": "Residual stiffness suite",
+      "config": "k=1e-4,1e-6,1e-8",
+      "runtime_s": 0.3123277480001434
+    },
+    {
+      "task": "Length-scale suite (4 runs)",
+      "config": "\u21130=0.05, 0.10, 0.20, 0.50",
+      "runtime_s": 0.3336861630000385
+    },
+    {
+      "task": "Full publication package build",
+      "config": "figures+tables+docs",
+      "runtime_s": 2.91047874700007
+    }
+  ],
+  "paths": {
+    "artwork": "/mnt/data/softwarex_submission_revised/softwarex_submission_package/artwork",
+    "figures_embed": "/mnt/data/softwarex_submission_revised/softwarex_submission_package/manuscript_assets/embedded_figures",
+    "pub_dir": "/mnt/data/softwarex_submission_revised/softwarex_submission_package/software_repo/outputs_publication",
+    "quick_dir": "/mnt/data/softwarex_submission_revised/softwarex_submission_package/software_repo/outputs_quick"
+  }
+}

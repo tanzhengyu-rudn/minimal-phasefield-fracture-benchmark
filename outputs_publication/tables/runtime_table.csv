@@ -1,0 +1,7 @@
+task,config,runtime_s
+Quick-run settings,N=81, schedule=quick,0.07263333000014427
+Baseline publication run,N=201, schedule=default,0.2558873400000721
+Mesh convergence suite,N=81:641,1.7703591100003
+Residual stiffness suite,k=1e-4,1e-6,1e-8,0.3123277480001434
+Length-scale suite (4 runs),ℓ0=0.05, 0.10, 0.20, 0.50,0.3336861630000385
+Full publication package build,figures+tables+docs,2.91047874700007
